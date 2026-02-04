@@ -1,0 +1,63 @@
+/************************************/
+/*          BELOW 1750px          */
+/************************************/
+
+@media (max-width: 110em) {
+  .field,
+  .value,
+  .date,
+  .time-hourly {
+    font-size: 2.4rem;
+  }
+
+  .weather-icon-today {
+    width: 80%;
+  }
+}
+
+/************************************/
+/*          BELOW 1536px          */
+/************************************/
+
+@media (max-width: 96em) {
+  .field,
+  .value,
+  .date,
+  .time-hourly {
+    font-size: 2rem;
+  }
+
+  .weather-icon-today {
+    width: 70%;
+  }
+}
+
+/************************************/
+/*          BELOW 1344px          */
+/************************************/
+
+@media (max-width: 84em) {
+  .field,
+  .value,
+  .date,
+  .time-hourly {
+    font-size: 1.8rem;
+  }
+
+  .container-days-list {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .list-days {
+    display: flex;
+    overflow-x: auto;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .container-day-info {
+    flex: 0 0 18rem;
+    /* width: 20rem; */
+  }
+}

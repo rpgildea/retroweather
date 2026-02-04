@@ -1,0 +1,402 @@
+/*
+--- 01 TYPOGRAPHY SYSTEM
+
+- Font Size System (px):
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+
+- Font weight:
+Default: 400
+Medium: 500
+Semi-bold: 600
+Bold: 700
+
+- Line heights:
+Default: 1
+Small: 1.05
+Medium: 1.2
+Paragraph default: 1.6
+Large: 1.8
+
+- Letter spacing
+-0.5px
+0.75px
+
+--- 02 COLORS
+BACKGROUND
+#0098CB
+#9AD2E1
+#000E22
+#FF31A5
+#FFB0DA
+
+ICON
+#090021
+- Primary: 
+- Tints:
+- Shades: 
+- Accents:
+- Greys: 
+#888
+#767676 (lightest grey allowed on #fff)
+#6f6f6f (lightest grey allowed on #fdf2e9)
+#555
+#333
+
+--- 05 SHADOWS
+
+box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
+box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.06);
+
+--- 06 BORDER RADIUS
+
+Default: 9px
+Medium: 11px
+
+--- 07 WHITESPACE
+
+- Spacing system (px):
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+*/
+
+html {
+  font-size: 62.5%;
+  /* overflow-x: hidden; */
+  scroll-behavior: smooth;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Audiowide";
+  font-weight: 400;
+  color: #f8f8ff;
+
+  background-image: url(/img/retro-synthwave-landscape-with-neon-grid.jpg);
+  background-size: 100vw;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 7.4rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 12rem;
+}
+
+section {
+  padding: 6.4rem 4.8rem;
+}
+
+.container {
+  padding: 2.4rem;
+  background-color: rgb(9, 0, 33, 0.8);
+  justify-items: center;
+}
+
+.date {
+  /* font-family: "Nothing You Could Do"; */
+  font-size: 3rem;
+  font-weight: 600;
+  /* color: #ff31a5; */
+}
+
+.field,
+.value {
+  font-size: 3rem;
+}
+
+/**************************************/
+/************** HEADER **************/
+/**************************************/
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.2rem;
+  height: 100vh;
+  gap: 9.6rem;
+}
+
+.container-title-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 9.8rem;
+  transition: all 1s;
+}
+
+.main-nav {
+}
+
+.main-nav-list {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 8rem;
+}
+
+.main-nav-link:link,
+.main-nav-link:visited {
+  font-family: "Nothing You Could Do";
+  font-size: 3.6rem;
+  font-weight: 600;
+  color: #ff31a5;
+  text-decoration: none;
+  transition: all 1s;
+}
+
+.main-nav-link:hover,
+.main-nav-link:active {
+  text-decoration: underline;
+}
+
+.location {
+  align-self: center;
+  justify-self: center;
+}
+/**************************************/
+/*********** SECTION TODAY ***********/
+/**************************************/
+.section-today {
+  /* background-color: black; */
+}
+.container-today {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4.8rem;
+  padding: 4.8rem 6.4rem 4.8rem;
+}
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-title {
+}
+
+.date-today {
+  letter-spacing: 0.4rem;
+}
+
+.container-details-today {
+  display: flex;
+  gap: 4.8rem;
+}
+
+.container-detail-today-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.weather-icon-today {
+  /* border-radius: 50% 25% / 10% 40%; */
+}
+
+.temperature-today {
+  font-family: "Nothing You Could Do";
+  /* font-size: 2.4rem; */
+  font-weight: 600;
+  color: #ff31a5;
+}
+
+.container-detail-today-right {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr 1fr;
+  /* repeat(4, 1fr); */
+  /* grid-template-rows: repeat(5, 1fr); */
+  column-gap: 2.4rem;
+  /* font-size: 2.4rem; */
+}
+
+.fields-col,
+.value-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.fields-col {
+}
+
+.fields-col-one-today {
+}
+
+.fields-col-two-today {
+}
+
+.field-today {
+}
+
+.value-col {
+  font-family: "Nothing You Could Do";
+  color: #ff31a5;
+}
+
+.value-col-one-today {
+}
+
+.value-col-two-today {
+}
+
+.value-today {
+}
+
+/**************************************/
+/*********** SECTION DAILY ***********/
+/**************************************/
+
+.container-days {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4.8rem;
+  padding: 4.8rem 4.8rem 6.4rem;
+}
+
+.list-days {
+  padding: 0 2.4rem;
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+}
+
+.weather-icon-daily {
+  border-radius: 20%;
+  width: 90%;
+  padding-bottom: 1.2rem;
+}
+
+.container-day-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.8rem;
+  background-color: black;
+  border-radius: 20%;
+  border: solid 0.2rem rgb(255, 49, 165, 0.8);
+  box-shadow: 0px 0px 1.2rem #ff31a5;
+}
+
+.field-daily {
+  /* font-size: 2.4rem; */
+}
+
+.value-daily {
+  font-size: 2.4rem;
+  font-family: "Nothing You Could Do";
+  color: #ff31a5;
+}
+
+/**************************************/
+/*********** SECTION HOURLY ***********/
+/**************************************/
+
+.section-hourly {
+}
+.container-hourly {
+}
+.container-details-hourly {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+}
+.column-names-hourly {
+  padding: 1.2rem;
+  display: flex;
+  /* gap: 4.8rem; */
+  align-items: center;
+  position: sticky;
+  font-size: 2.4rem;
+  text-align: center;
+  background-color: rgba(30, 20, 30, 0.85);
+}
+.field-hourly {
+}
+
+.container-hourly-list {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  overflow-y: auto;
+  gap: 1.2rem;
+}
+.container-hourly-item {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 0.8rem;
+  background-color: rgba(30, 20, 30, 0.85);
+  border: solid 0.2rem rgb(255, 49, 165, 0.8);
+  box-shadow: 0px 0px 0.8rem #ff31a5;
+}
+
+.container-hourly-date {
+  display: inline-block;
+  align-items: center;
+  font-size: 3rem;
+}
+
+.time-hourly {
+  font-size: 3rem;
+  padding: 1.8rem;
+}
+.value-hourly {
+  font-size: 3rem;
+  font-family: "Nothing You Could Do";
+  color: #ff31a5;
+  padding: 1.8rem;
+}
+.weather-icon-hourly {
+  width: 50%;
+}
+
+/* Specific widths to match columns perfectly (recommended) */
+.field-hourly-time,
+.time-hourly {
+  flex: 0.8;
+} /* Time slightly narrower */
+.field-hourly-temp,
+.value-hourly-temp {
+  flex: 0.8;
+}
+.field-hourly-img,
+.container-img-hourly {
+  flex: 1;
+}
+.field-hourly-windspeed,
+.value-hourly-windspeed {
+  flex: 1.2;
+}
+.field-hourly-winddirection,
+.value-hourly-winddirection {
+  flex: 1.5;
+} /* Longer text */
+.field-hourly-humidity,
+.value-hourly-humidity {
+  flex: 1;
+}
+.field-hourly-precipitation,
+.value-hourly-precipitation {
+  flex: 1.2;
+}

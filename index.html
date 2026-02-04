@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Audiowide&family=Nothing+You+Could+Do&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="script.js"></script>
+    <title>Weather Website</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container-title-nav">
+        <h1 class="title">CyberWeather</h1>
+        <nav class="main-nav">
+          <ul class="main-nav-list">
+            <li><a class="main-nav-link" href="#today">Today</a></li>
+            <li><a class="main-nav-link" href="#days">7-Day</a></li>
+            <li><a class="main-nav-link" href="#hourly">Hourly</a></li>
+          </ul>
+        </nav>
+      </div>
+      <section class="section-location">
+        <div class="container-location">
+          <h2 class="location"></h2>
+        </div>
+      </section>
+    </header>
+    <main>
+      <section class="section-today" id="today">
+        <div class="container container-today">
+          <div class="section-heading">
+            <h2 class="section-title">Today</h2>
+            <time class="date date-today"></time>
+          </div>
+          <div class="container-details-today">
+            <div class="container-detail-today-left">
+              <img
+                class="weather-icon weather-icon-today"
+                src=""
+                alt="Sunny Icon"
+              />
+              <p class="value temperature-today"></p>
+            </div>
+            <div class="container-detail-today-right">
+              <div class="field fields-col fields-col-one-today">
+                <p class="field field-today">Humidity</p>
+                <p class="field field-today">Wind Speed</p>
+                <p class="field field-today">Wind Direction</p>
+                <p class="field field-today">Wind Gusts</p>
+                <p class="field field-today">Surface Pressure</p>
+              </div>
+              <div class="value value-col value-col-one-today">
+                <p class="value value-today value-today-humidity"></p>
+                <p class="value value-today value-today-wind_speed"></p>
+                <p class="value value-today value-today-wind_direction"></p>
+                <p class="value value-today value-today-wind_gusts"></p>
+                <p class="value value-today value-today-surface_pressure"></p>
+              </div>
+              <div class="field fields-col fields-col-two-today">
+                <p class="field field-today">Cloud Cover</p>
+                <p class="field field-today">Precipitation</p>
+                <p class="field field-today">Rain</p>
+                <p class="field field-today">Showers</p>
+                <p class="field field-today">Snowfall</p>
+              </div>
+              <div class="value value-col value-col-two-today">
+                <p class="value value-today value-today-cloud_cover"></p>
+                <p class="value value-today value-today-precipitation"></p>
+                <p class="value value-today value-today-rain"></p>
+                <p class="value value-today value-today-showers"></p>
+                <p class="value value-today value-today-snowfall"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-days" id="days">
+        <div class="container container-days">
+          <h2 class="section-title">7-Day</h2>
+          <div class="container-days-list">
+            <div class="list-days"></div>
+          </div>
+        </div>
+      </section>
+      <section class="section-hourly" id="hourly">
+        <div class="container container-hourly">
+          <h2 class="section-title">Hourly</h2>
+          <div class="container-details-hourly">
+            <div class="column-names-hourly">
+              <p class="field field-hourly field-hourly-time">Time</p>
+              <p class="field field-hourly field-hourly-temp">Temp</p>
+              <p class="field field-hourly field-hourly-img">Image</p>
+              <p class="field field-hourly field-hourly-windspeed">
+                Wind Speed
+              </p>
+              <p class="field field-hourly field-hourly-winddirection">
+                Wind Direction
+              </p>
+              <p class="field field-hourly field-hourly-humidity">Humidity</p>
+              <p class="field field-hourly field-hourly-precipitation">
+                Precipitation
+              </p>
+            </div>
+            <div class="container-hourly-list">
+              <!-- <div class="container-hourly-item container-hourly-date">
+                <p>12-18-2025</p>
+              </div>
+              <div class="container-hourly-item">
+                <time class="time-hourly">3pm</time>
+                <p class="value-hourly value-hourly-temp">59&deg;F</p>
+                <div class="container-img-hourly">
+                  <img
+                    class="img-hourly"
+                    src="img/Weather_Icons/Sunny_Icon.PNG"
+                    alt="icon"
+                  />
+                </div>
+                <p class="value-hourly value-hourly-windspeed">12mp/h</p>
+                <p class="value-hourly value-hourly-winddirection">55&deg;</p>
+                <p class="value-hourly value-hourly-humidity">45%</p>
+                <p class="value-hourly value-hourly-precipitation">0inch</p>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
